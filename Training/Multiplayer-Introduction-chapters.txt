@@ -1,11 +1,12 @@
 0:00 1. Welcome
-0:13 2. One approved version, many assistants
-0:40 3. Which one are you?
-1:06 4. Editors: set up once
-1:41 5. Making a change: just say it
-2:04 6. What happens behind the scenes
-2:33 7. Clinical changes: one Approve
-2:59 8. Safety rails
-3:40 9. Reviewing with the question form
-4:10 10. Where to look
-4:28 11. Get started
+0:13 2. One approved version, many people
+0:43 3. Find your part
+1:10 4. Reviewers: no account, no AI
+1:43 5. Editors: set up once
+2:23 6. Editors: just say it
+2:49 7. What happens behind the scenes
+3:18 8. Protected parts: one Approve
+3:48 9. The lead: who may do what
+4:10 10. Public or private project
+4:38 11. Safety rails
+5:14 12. Get started
