@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video: how multiplayer works</title>
+<meta name="description" content="A short introduction, with captions and chapters: how a team changes one project together with AI.">
+<meta property="og:title" content="Video: how multiplayer works">
+<meta property="og:image" content="https://nbhakta82.github.io/multiplayer-guide/Training/Multiplayer-Introduction-poster.jpg">
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="site.css">
+<!-- Published at the top of the GitHub repository: Training/ is copied there from OneDrive, so paths are relative to it. -->
+</head><body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Multiplayer<small>One project, many people, each with AI</small></a>
+  <nav aria-label="Pages"><a href="index.html">Home</a><a href="reviewer.html">Reviewers</a><a href="editor.html">Editors</a><a href="lead.html">Lead</a><a href="how.html">How it works</a><a href="faq.html">Questions</a><a href="video.html" aria-current="page">Video</a></nav>
+  <img src="assets/st-jude-global-logo.png" alt="St. Jude Global">
+</div></header>
+
+<div class="pagehead"><div class="wrap"><p class="kick">Video</p><h1>How multiplayer works</h1><p class="sub">A short introduction for people new to AI tools and GitHub. Captions are on; click a chapter to jump to it, for example your own part.</p></div></div>
+
+<div class="wrap">
+<section id="video">
+  <div class="player">
+    <div><video id="v" controls preload="metadata" playsinline poster="Training/Multiplayer-Introduction-poster.jpg" src="Training/Multiplayer-Introduction.mp4">
+      <track kind="captions" src="Training/Multiplayer-Introduction.vtt" srclang="en" label="English" default></video>
+      <div class="btns"><a class="btn primary" href="index.html#roles">Find your part</a><a class="btn" href="how.html">How it works</a></div></div>
+    <div class="card chapters"><h3>Chapters</h3><ol id="ch"></ol>
+      <p style="padding:0 18px"><a href="Training/Multiplayer-Introduction.mp4" download>Download the video</a></p></div>
+  </div>
+</section>
+</div>
+
+<footer><div class="wrap"><span><b>Multiplayer</b> &nbsp;A guide for project teams &middot; Developed by Nickhill Bhakta</span><span>St. Jude Global &middot; St. Jude Children's Research Hospital</span></div></footer>
+<script src="site.js"></script>
+<script src="Training/Multiplayer-Introduction-chapters.js"></script>
+<script>
+// Chapters come from the video build. #ch3 opens the third chapter.
+const v = document.getElementById('v'), list = document.getElementById('ch'), chs = window.MULTIPLAYER_CHAPTERS || [];
+list.innerHTML = chs.map(c => `<li tabindex="0" data-t="${c.start}"><b>${c.n}</b><span>${c.title}</span><em>${c.clock}</em></li>`).join('');
+const items = [...list.children];
+const go = li => { v.currentTime = +li.dataset.t + 0.05; v.play(); };
+items.forEach(li => { li.onclick = () => go(li); li.onkeydown = e => { if (e.key === 'Enter') go(li); }; });
+v.addEventListener('timeupdate', () => { let k = 0; chs.forEach((c, i) => { if (v.currentTime >= c.start) k = i; });
+  items.forEach((li, i) => li.classList.toggle('cur', i === k)); });
+const h = location.hash.match(/^#ch(\d+)$/);
+if (h && chs[+h[1] - 1]) v.addEventListener('loadedmetadata', () => { v.currentTime = chs[+h[1] - 1].start; }, { once: true });
+</script>
+</body></html>

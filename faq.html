@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions and answers &middot; Multiplayer</title>
+<meta name="description" content="Plain answers for people new to AI tools and GitHub.">
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Multiplayer<small>One project, many people, each with AI</small></a>
+  <nav aria-label="Pages"><a href="index.html">Home</a><a href="reviewer.html">Reviewers</a><a href="editor.html">Editors</a><a href="lead.html">Lead</a><a href="how.html">How it works</a><a href="faq.html" aria-current="page">Questions</a><a href="video.html">Video</a></nav>
+  <img src="assets/st-jude-global-logo.png" alt="St. Jude Global">
+</div></header>
+
+<div class="pagehead"><div class="wrap">
+  <p class="kick">Questions</p>
+  <h1>Questions people ask</h1>
+  <p class="sub">Press a question to open its answer.</p>
+</div></div>
+
+<div class="wrap">
+<section>
+  <h2>The words</h2>
+  <div class="tablebox"><table>
+    <tr><th>Word</th><th>What it means</th></tr>
+    <tr><td>GitHub</td><td>A website that stores a project and every change to it.</td></tr>
+    <tr><td>Repository, "repo"</td><td>One project on GitHub.</td></tr>
+    <tr><td>AI assistant (agent)</td><td>A program like Claude Code, Copilot or Codex that reads and changes files for you when you ask.</td></tr>
+    <tr><td>Approved version, "main"</td><td>The one version that counts.</td></tr>
+    <tr><td>Check-out</td><td>A note that reserves a part while somebody works on it.</td></tr>
+    <tr><td>Branch</td><td>Your own copy of the project, where your change is made.</td></tr>
+    <tr><td>Pull request</td><td>A change sent to become part of the approved version.</td></tr>
+    <tr><td>Merge / publish</td><td>Put the change into the approved version. It happens by itself.</td></tr>
+    <tr><td>Checks</td><td>Automatic tests run on every change.</td></tr>
+    <tr><td>Issue</td><td>A comment or note on the project page.</td></tr>
+    <tr><td>Protected part</td><td>A part whose changes a person approves, for example clinical content.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Starting out</h2>
+  <details><summary>Do I need to know how to code?</summary><div><p>No. You say what you want in ordinary words. Your assistant writes any code.</p></div></details>
+  <details><summary>Do I need to pay for anything?</summary><div><p>A GitHub account is free, and reviewing needs nothing at all. Editors need an AI assistant: Claude Code needs a paid plan; Copilot has a free plan with a monthly allowance; for Codex it depends on your ChatGPT plan.</p></div></details>
+  <details><summary>Is it safe to let an AI change a project?</summary><div><p>There are safeguards, but AI can be wrong. Protected parts need a person's approval, every change is checked automatically and recorded, and anything can be undone. The checks cannot tell whether a sentence is true, and the lead's and trusted publishers' own changes go live without a second person. Check every number against its source.</p></div></details>
+  <details><summary>Can I break something?</summary><div><p>It is hard to. You work on your own copy. The approved version changes only through a checked, recorded change, and any change can be reverted.</p></div></details>
+</section>
+
+<section>
+  <h2>Reviewers</h2>
+  <details><summary>I do not have a GitHub account. Can I still answer?</summary><div><p>Yes. Fill in the form and press <b>Send</b>. If there is no Send button, press <b>Download my answers</b> and email the file to the lead.</p></div></details>
+  <details><summary>Who sees my answers?</summary><div><p>Answers sent with Send pass through a web service (Cloudflare) to the lead's private inbox; emailed answers go to the lead. Only an old "Send through GitHub" button posts publicly. If your answer changes the project, your name may be recorded there; in a public project anyone can see that.</p></div></details>
+  <details><summary>Should I be invited to the project?</summary><div><p>No. An invitation lets you change files, which reviewers do not do.</p></div></details>
+</section>
+
+<section>
+  <h2>Editors and lead</h2>
+  <details><summary>Two of us want to change the same thing.</summary><div><p>The second assistant sees the check-out and says who has it. Ask them, or work on something else. After 48 quiet hours, or if they agree, it can be taken over.</p></div></details>
+  <details><summary>How do I know who is working on what?</summary><div><p>Ask your assistant: "What is waiting for me, and who is working on what?" The project page also lists open check-outs under Issues, label "check-out".</p></div></details>
+  <details><summary>Do I have to approve or merge my own changes?</summary><div><p>No. Say what you want. It goes live when the checks pass, unless it changes a protected part and you are not the lead or a trusted publisher: then it waits for one Approve.</p></div></details>
+  <details><summary>I am the lead. When do I have to do something?</summary><div><p>When a change to a protected part asks for your Approve, when experts disagree, when you allow an exception to a rule, or when someone joins or leaves. See <a href="lead.html">For the lead</a>.</p></div></details>
+  <details><summary>What is an "override"?</summary><div><p>The assistants' word for an exception to a fixed rule. Only the lead can give one, for one change. Your assistant asks before it starts, the lead answers in words, and the assistant writes it down with those words.</p></div></details>
+  <details><summary>How do I undo somebody's change?</summary><div><p>"Show me what changed this week", then "Revert pull request number ___". Nothing is deleted from the history.</p></div></details>
+</section>
+
+<section>
+  <h2>When something goes wrong</h2>
+  <details><summary>A red cross on my change.</summary><div><p>A check failed. Nothing is lost and nothing is live. Say: "The checks failed on my change. Find out why and fix it."</p></div></details>
+  <details><summary>"Two versions cannot be combined."</summary><div><p>Somebody changed the same lines. Say: "Combine them, keeping what both meant. If they contradict, ask me." Check the result.</p></div></details>
+  <details><summary>"Page not found" on a project.</summary><div><p>It is private. Sign in to GitHub with the account the lead invited, and accept the invitation.</p></div></details>
+  <details><summary>The assistant says it may not do something.</summary><div><p>Ask it why, in plain words. If a rule stands in the way, the lead decides.</p></div></details>
+  <details><summary>Can I keep the project in OneDrive or iCloud?</summary><div><p>No. Those services can damage the history, and the tools refuse to work there. Keep it in team-projects in your home folder.</p></div></details>
+  <details><summary>I get too many emails.</summary><div><p>See <a href="editor.html#quiet">Fewer emails</a>.</p></div></details>
+</section>
+
+<section>
+  <h2>Privacy</h2>
+  <details><summary>What may I never write?</summary><div><p>Anything about a real patient, passwords, or confidential documents: not in changes, comments, forms, screenshots or the chat with your AI assistant, and do not attach such files. If something slips through, tell the lead at once: undoing a change does not erase it from the history.</p></div></details>
+  <details><summary>Who can see what I write on GitHub?</summary><div><p>In a public project, everybody, including your username. In a private project, only invited people.</p></div></details>
+  <details><summary>Can I reply to GitHub's emails?</summary><div><p>Better not. Your reply becomes a comment on the project page, often with your signature and the whole email below it. Answer on the website.</p></div></details>
+</section>
+
+<p>Still stuck? Ask the project lead.</p>
+</div>
+
+<footer><div class="wrap"><span><b>Multiplayer</b> &nbsp;A guide for project teams &middot; Developed by Nickhill Bhakta</span><span>St. Jude Global &middot; St. Jude Children's Research Hospital</span></div></footer>
+<script src="site.js"></script>
+</body></html>

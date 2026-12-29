@@ -1,0 +1,331 @@
+1
+00:00:01,500 --> 00:00:02,009
+Welcome.
+
+2
+00:00:02,009 --> 00:00:06,400
+This short video is for people who are new to AI tools and to GitHub.
+
+3
+00:00:06,400 --> 00:00:10,854
+It shows how a team changes one project together, what you need to do,
+
+4
+00:00:10,854 --> 00:00:12,572
+and what happens by itself.
+
+5
+00:00:14,380 --> 00:00:19,157
+Multiplayer means several people working on the same project at the same time,
+
+6
+00:00:19,157 --> 00:00:21,178
+each with their own AI assistant.
+
+7
+00:00:21,178 --> 00:00:22,770
+You do not write any code.
+
+8
+00:00:22,770 --> 00:00:25,281
+You say what you want, in your own words.
+
+9
+00:00:26,000 --> 00:00:29,140
+A website called GitHub keeps one approved version.
+
+10
+00:00:29,140 --> 00:00:34,128
+Every change is checked automatically and recorded, and any change can be undone.
+
+11
+00:00:34,840 --> 00:00:37,601
+Reviewers do not need an AI assistant at all.
+
+12
+00:00:37,601 --> 00:00:39,811
+They answer questions on a web form.
+
+13
+00:00:41,620 --> 00:00:42,851
+There are four parts.
+
+14
+00:00:42,851 --> 00:00:44,375
+Most people are reviewers:
+
+15
+00:00:44,375 --> 00:00:48,361
+they answer questions or say what is wrong, with nothing to install.
+
+16
+00:00:49,080 --> 00:00:52,835
+Editors make changes by telling their AI assistant what to do.
+
+17
+00:00:53,560 --> 00:00:56,765
+A trusted publisher is an editor the lead has named.
+
+18
+00:00:56,765 --> 00:00:59,107
+Their changes go live without waiting.
+
+19
+00:00:59,840 --> 00:01:04,586
+And the project lead approves colleagues' clinical changes, settles disagreements,
+
+20
+00:01:04,586 --> 00:01:05,685
+and invites people.
+
+21
+00:01:07,500 --> 00:01:09,580
+To make changes, you set up once.
+
+22
+00:01:09,580 --> 00:01:14,497
+First, make a free GitHub account, and send your username to the project lead.
+
+23
+00:01:15,200 --> 00:01:17,672
+You will receive an invitation by email.
+
+24
+00:01:17,672 --> 00:01:19,403
+Accept it within seven days.
+
+25
+00:01:20,120 --> 00:01:25,083
+Then install one AI assistant that can work with files on your computer:
+
+26
+00:01:25,083 --> 00:01:28,461
+GitHub Copilot in VS Code, Claude Code, or Codex.
+
+27
+00:01:29,200 --> 00:01:33,541
+Last, copy the set-up request from the guide, with your project's address,
+
+28
+00:01:33,541 --> 00:01:35,360
+and paste it to your assistant.
+
+29
+00:01:35,360 --> 00:01:40,229
+It installs what it needs, helps you sign in, and tells you who is working on what.
+
+30
+00:01:42,060 --> 00:01:44,257
+Making a change is a conversation.
+
+31
+00:01:44,257 --> 00:01:45,420
+Say what you want.
+
+32
+00:01:45,420 --> 00:01:48,716
+For clinical changes, also say where it comes from.
+
+33
+00:01:49,440 --> 00:01:51,664
+Your assistant does the technical work.
+
+34
+00:01:51,664 --> 00:01:55,200
+You do not have to type commands, or ask it to merge anything.
+
+35
+00:01:55,920 --> 00:02:00,329
+When it is done, it tells you what changed, where to see it, and how to undo it.
+
+36
+00:02:00,329 --> 00:02:03,084
+If you want to look before it goes live, just add:
+
+37
+00:02:03,084 --> 00:02:03,856
+show me first.
+
+38
+00:02:05,660 --> 00:02:08,065
+Here is what happens behind the scenes.
+
+39
+00:02:08,065 --> 00:02:11,704
+First, your assistant checks out the part you are changing.
+
+40
+00:02:11,704 --> 00:02:13,677
+That is a note on GitHub saying:
+
+41
+00:02:13,677 --> 00:02:14,972
+this is mine for now.
+
+42
+00:02:14,972 --> 00:02:16,945
+Other assistants leave it alone.
+
+43
+00:02:17,680 --> 00:02:20,699
+It makes the change in your own copy, and saves it.
+
+44
+00:02:20,699 --> 00:02:21,883
+Nothing is live yet.
+
+45
+00:02:22,600 --> 00:02:24,638
+Then GitHub runs automatic checks.
+
+46
+00:02:24,638 --> 00:02:26,077
+They take a few minutes.
+
+47
+00:02:26,800 --> 00:02:30,441
+When they pass, the change becomes part of the approved version,
+
+48
+00:02:30,441 --> 00:02:32,432
+and the check-out closes by itself.
+
+49
+00:02:34,260 --> 00:02:36,059
+One thing waits for a person.
+
+50
+00:02:36,059 --> 00:02:41,456
+If a colleague changes clinical content, it waits for the lead, or a trusted publisher,
+
+51
+00:02:41,456 --> 00:02:42,324
+to approve it.
+
+52
+00:02:43,040 --> 00:02:48,435
+The lead gets a message, reads a short summary, tries the preview, and presses Approve.
+
+53
+00:02:48,435 --> 00:02:49,675
+Or asks for changes.
+
+54
+00:02:50,400 --> 00:02:52,229
+Then it goes live by itself.
+
+55
+00:02:52,229 --> 00:02:55,756
+Changes to layout and instructions do not wait at all,
+
+56
+00:02:55,756 --> 00:02:58,827
+and the lead's own changes need no second step.
+
+57
+00:03:00,660 --> 00:03:01,913
+A few safety rails.
+
+58
+00:03:01,913 --> 00:03:07,582
+Never enter patient information anywhere, not even in the chat with your AI assistant.
+
+59
+00:03:07,582 --> 00:03:10,879
+Many projects are public, so anyone can read them.
+
+60
+00:03:11,600 --> 00:03:15,268
+Some things are fixed rules, such as the order of the sources.
+
+61
+00:03:15,268 --> 00:03:19,409
+If a request would break one, your assistant says so before it starts,
+
+62
+00:03:19,409 --> 00:03:21,776
+and only the lead can make an exception.
+
+63
+00:03:22,480 --> 00:03:26,538
+Every version is kept, so a change can be undone in one sentence.
+
+64
+00:03:26,538 --> 00:03:29,285
+Undoing does not erase what was once public.
+
+65
+00:03:30,000 --> 00:03:32,458
+And remember that AI tools make mistakes,
+
+66
+00:03:32,458 --> 00:03:36,055
+and automatic checks cannot tell whether a sentence is true.
+
+67
+00:03:36,055 --> 00:03:39,472
+Check every number and recommendation against its source.
+
+68
+00:03:41,300 --> 00:03:43,606
+Reviewers answer questions on a web form.
+
+69
+00:03:43,606 --> 00:03:45,012
+Answer the ones you know.
+
+70
+00:03:45,720 --> 00:03:48,195
+Send through GitHub is public, with your name.
+
+71
+00:03:48,920 --> 00:03:53,238
+To answer in private, download your answers and email them to the lead.
+
+72
+00:03:53,238 --> 00:03:57,069
+If your answer changes a page, your name may still be recorded.
+
+73
+00:03:57,800 --> 00:04:02,447
+If you send through GitHub, an automatic reply arrives within a few minutes:
+
+74
+00:04:02,447 --> 00:04:08,011
+what was received, what is still open, and anything that differs from what you said before.
+
+75
+00:04:08,011 --> 00:04:09,661
+Answer there, not by email.
+
+76
+00:04:11,500 --> 00:04:14,145
+To see where things stand, just ask your assistant.
+
+77
+00:04:14,880 --> 00:04:18,784
+The lead finds everything waiting for approval on one GitHub page.
+
+78
+00:04:19,520 --> 00:04:21,935
+The guide shows how to get fewer emails.
+
+79
+00:04:21,935 --> 00:04:24,230
+And if a check fails, nothing is lost:
+
+80
+00:04:24,230 --> 00:04:27,008
+ask your assistant to find out why and fix it.
+
+81
+00:04:28,820 --> 00:04:30,035
+That is multiplayer:
+
+82
+00:04:30,035 --> 00:04:33,739
+say what you want, and your assistant and GitHub do the rest.
+
+83
+00:04:33,739 --> 00:04:35,561
+Open the guide to get started.

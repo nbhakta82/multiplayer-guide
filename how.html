@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works &middot; Multiplayer</title>
+<meta name="description" content="What happens when an editor asks for a change, who approves what, and the rules.">
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Multiplayer<small>One project, many people, each with AI</small></a>
+  <nav aria-label="Pages"><a href="index.html">Home</a><a href="reviewer.html">Reviewers</a><a href="editor.html">Editors</a><a href="lead.html">Lead</a><a href="how.html" aria-current="page">How it works</a><a href="faq.html">Questions</a><a href="video.html">Video</a></nav>
+  <img src="assets/st-jude-global-logo.png" alt="St. Jude Global">
+</div></header>
+
+<div class="pagehead"><div class="wrap">
+  <p class="kick">How it works</p>
+  <h1>What happens when you ask for a change</h1>
+  <p class="sub">You ask once. The rest happens by itself, and you are told what happened.</p>
+</div></div>
+
+<div class="wrap">
+<section id="flow">
+  <h2>One change, from your words to the approved version</h2>
+  <div class="flow">
+    <div class="step"><span class="who">You</span><b>1. Ask</b>"Change ___. The source is ___."</div><div class="arrow" aria-hidden="true"></div>
+    <div class="step"><span class="who">Your assistant</span><b>2. Check out</b>Reserves the part in your name.</div><div class="arrow" aria-hidden="true"></div>
+    <div class="step"><span class="who">Your assistant</span><b>3. Save</b>Makes the change in your own copy. Nothing is live.</div><div class="arrow" aria-hidden="true"></div>
+    <div class="step"><span class="who">GitHub</span><b>4. Check</b>Automatic checks, usually a few minutes.</div><div class="arrow" aria-hidden="true"></div>
+    <div class="step live"><span class="who">Automatic</span><b>5. Live</b>It joins the approved version; a website updates soon after.</div>
+  </div>
+  <div class="branch">
+    <div class="step wait"><b>A protected part, changed by an editor?</b>After step 4 it waits for the lead or a trusted publisher to press <strong>Approve</strong>.</div>
+    <div class="step"><b>Want to see it first?</b>Add "Show me first." Your assistant holds it until you say publish. (In a public project the draft is already visible.)</div>
+  </div>
+  <p>Your assistant never asks you to "merge". When it is done it tells you: what changed, what a reader is now told differently, where to see it, and how to undo it.</p>
+  <figure><div class="scroll"><img src="screens/change.png" alt="A change on GitHub with its title and the label Merged." loading="lazy"></div><figcaption>A change on GitHub, called a "pull request". "Merged" means it is part of the approved version. (All screens on this page are from an example made for this guide.)</figcaption></figure>
+</section>
+
+<section id="checkout">
+  <h2>Check-out: how people avoid overwriting each other</h2>
+  <p>The project is split into <b>parts</b> (for example one page, one topic, or the look). Before changing a part, your assistant puts a note on GitHub: "this part is mine for now". You type nothing.</p>
+  <ul>
+    <li>While it is yours, other assistants leave it alone. If a colleague holds a part you need, yours says who, with a link to ask them.</li>
+    <li>One note covers your whole task, even if it touches two parts.</li>
+    <li>The note closes by itself when your change is live.</li>
+    <li>If a note is quiet for 48 hours with nothing sent, a colleague may take over. Saved work is not deleted.</li>
+    <li>It is an agreement that every assistant follows, not a lock.</li>
+  </ul>
+  <figure><div class="scroll"><img src="screens/checkout.png" alt="A check-out note on GitHub: content/welcome, Add where to park." loading="lazy"></div><figcaption>An open check-out: the welcome page is reserved, to add where to park.</figcaption></figure>
+</section>
+
+<section id="versions">
+  <h2>Versions: nothing is lost</h2>
+  <p>GitHub keeps every version. The <b>approved version</b> (GitHub calls it <code>main</code>) is the one that counts. Everyone works on a copy of it, and each change that comes back is recorded with a name, a date and a reason.</p>
+  <ul>
+    <li><b>Undo something that is live:</b> "Revert pull request number ___." The undo is a change too, so it is checked, recorded and, for protected parts from an editor, approved. It does not erase: the earlier version stays in the history.</li>
+    <li><b>Two changes to the same lines:</b> the assistant stops and combines them, keeping what both meant. If they contradict, for example two different numbers, it asks.</li>
+  </ul>
+  <figure><div class="scroll"><img src="screens/history.png" alt="The history of a project on GitHub: a list of changes with names and times." loading="lazy"></div><figcaption>The history, newest first. A green tick means nothing failed; small numbers such as 2 / 3 mean one check was skipped because it was not needed.</figcaption></figure>
+</section>
+
+<section id="approval">
+  <h2>Who approves what</h2>
+  <p>Each project marks some parts as <b>protected</b>: the things the lead wants a person to check, for example clinical content, prices or model inputs. The project's page says which.</p>
+  <div class="tablebox"><table>
+    <tr><th>What changed</th><th>Editor</th><th>Trusted publisher or lead</th></tr>
+    <tr><td>Ordinary parts (for example layout or instructions)</td><td>Live after the checks</td><td>Live after the checks</td></tr>
+    <tr><td>Protected parts</td><td><b>Needs one Approve</b></td><td>Live after the checks</td></tr>
+    <tr><td>The checks and the fixed rules</td><td>Needs the lead's exception</td><td>Needs the lead's exception</td></tr>
+  </table></div>
+  <div class="note">Automatic checks cannot tell whether a sentence or a number is true. A change by the lead or a trusted publisher goes live <b>without a second person looking at it</b>. Ask for a second opinion when it matters.</div>
+  <p>In a private project on a free GitHub account, GitHub does not enforce these rules; the assistants follow them.</p>
+</section>
+
+<section id="rules">
+  <h2>Fixed rules</h2>
+  <p>Some things may not change "while doing something else". Each project lists them on a page called <b>RULES</b>. For example:</p>
+  <ul>
+    <li>Statements name their sources, in a set order.</li>
+    <li>No patient information or passwords.</li>
+    <li>Reference codes are never renamed.</li>
+    <li>The look stays as it is.</li>
+    <li>Tests and checks are never weakened.</li>
+  </ul>
+  <p>Your assistant tells you <b>before it starts</b> if what you ask would break a rule. Only the lead can make an exception, for that one change.</p>
+</section>
+</div>
+
+<footer><div class="wrap"><span><b>Multiplayer</b> &nbsp;A guide for project teams &middot; Developed by Nickhill Bhakta</span><span>St. Jude Global &middot; St. Jude Children's Research Hospital</span></div></footer>
+<script src="site.js"></script>
+</body></html>

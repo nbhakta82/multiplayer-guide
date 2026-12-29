@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For the project lead &middot; Multiplayer</title>
+<meta name="description" content="What the project lead does: approve, decide, manage who can do what, and set up a team project.">
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Multiplayer<small>One project, many people, each with AI</small></a>
+  <nav aria-label="Pages"><a href="index.html">Home</a><a href="reviewer.html">Reviewers</a><a href="editor.html">Editors</a><a href="lead.html" aria-current="page">Lead</a><a href="how.html">How it works</a><a href="faq.html">Questions</a><a href="video.html">Video</a></nav>
+  <img src="assets/st-jude-global-logo.png" alt="St. Jude Global">
+</div></header>
+
+<div class="pagehead"><div class="wrap">
+  <p class="kick">For the project lead</p>
+  <h1>You decide. Your assistant does the rest.</h1>
+  <p class="sub">Three jobs: approve, settle disagreements, and decide who may do what.</p>
+</div></div>
+
+<div class="wrap">
+<section id="approve">
+  <h2>1. Approve a colleague's change to a protected part</h2>
+  <p>GitHub emails you. You can read it on GitHub, or ask your assistant first:</p>
+  <div class="say"><q>What is waiting for my approval? For each, tell me who changed what, what a reader would now be told differently, and whether the source supports it.</q></div>
+  <p>To approve: open the change from the email or your assistant's link, check the new wording or number against its source, then open <b>Files changed</b>, <b>Submit review</b>, choose <b>Approve</b> and submit. If unsure, choose <b>Request changes</b> and say why. <a href="editor.html#trusted">What the screen looks like</a>.</p>
+  <p>Do not rely on email alone: <a href="https://github.com/pulls/review-requested">github.com/pulls/review-requested</a> lists changes asking for you, and your assistant can list everything waiting.</p>
+</section>
+
+<section id="decide">
+  <h2>2. Settle what the team cannot</h2>
+  <p>When experts answer differently, two changes contradict each other, or a source contradicts itself, the assistants stop and ask. They never pick for you.</p>
+  <p><b>Answers from reviewers.</b> The form's Send button passes a reviewer's name, role and answers through a web service (Cloudflare) to your private inbox on GitHub, and you get an email. Names are not checked, so confirm an important answer with the person. Say: "Handle the new answers from reviewers." Your assistant makes a change from the clear answers, <b>shows it to you first</b>, and lists what is unclear. Another team needs its own free inbox: ask Nickhill Bhakta for the set-up.</p>
+</section>
+
+<section id="people">
+  <h2>3. Manage who can do what</h2>
+  <p>Just ask your assistant. It checks the username with you first.</p>
+  <div class="tablebox"><table>
+    <tr><th>You want to</th><th>Say</th><th>Or on GitHub yourself</th></tr>
+    <tr><td>Add an editor</td><td>"Invite USERNAME to the project."</td><td>Project page, <b>Settings</b>, <b>Collaborators</b>, <b>Add people</b></td></tr>
+    <tr><td>Name a trusted publisher</td><td>"Make USERNAME a trusted publisher."</td><td>Through your assistant only</td></tr>
+    <tr><td>Stop trusting someone</td><td>"Stop trusting USERNAME."</td><td>Through your assistant only</td></tr>
+    <tr><td>Remove someone</td><td>"Remove USERNAME from the project."</td><td><b>Settings</b>, <b>Collaborators</b>, <b>Remove</b></td></tr>
+    <tr><td>See who has what</td><td>"Who can change this project, and who is trusted?"</td><td><b>Settings</b>, <b>Collaborators</b></td></tr>
+    <tr><td>Add a reviewer</td><td colspan="2">Nothing to set up: send them the form's link, or the form as a file.</td></tr>
+  </table></div>
+  <div class="note">Everyone you invite can change files: a personal GitHub account has no view-only invitation. <b>Never invite reviewers.</b></div>
+  <p>Trusting or un-trusting someone changes a safeguard, so your assistant asks you to confirm it as an exception (below). Afterwards, ask who is trusted: GitHub's Collaborators page does not show it. When someone leaves, have their open work handed over, stop trusting them, then remove them.</p>
+</section>
+
+<section id="override">
+  <h2>Exceptions to fixed rules</h2>
+  <p>Fixed rules (for example the sources, reference codes and the checks) stand above every request, also yours. If a request would break one, your assistant says so <b>before it starts</b>. Only you can allow it, for that one change: answer in your own words, and your assistant records them.</p>
+</section>
+
+<section id="setup-project">
+  <h2>Turn on multiplayer for a project (once)</h2>
+  <ol class="plain">
+    <li>Ask your assistant: "Set up multiplayer for this project." It adds the multiplayer kit, a ready-made set of tools and rules (ask Nickhill Bhakta for it if your assistant does not have it).</li>
+    <li>Answer its questions: <b>public or private</b>, which parts are <b>protected</b> and who approves them, what is <b>fixed</b>, and how to split the project into <b>parts</b>. For a dashboard or a model, protect the inputs and calculations, and have one known result checked against its source.</li>
+    <li>Before anything is uploaded, ask to see the list of files. No patient data goes in, public or private.</li>
+    <li>It tests the safeguards with deliberate mistakes, and checks the settings (a "health check").</li>
+    <li>Then invite your editors and send them this guide; send reviewers only the form. Help one editor through a small first change.</li>
+  </ol>
+  <p>Some projects need preparing first, for example ones built so that only one person saves changes. Your assistant will say so.</p>
+  <p><a href="index.html#public-private">What differs between public and private projects</a></p>
+</section>
+</div>
+
+<footer><div class="wrap"><span><b>Multiplayer</b> &nbsp;A guide for project teams &middot; Developed by Nickhill Bhakta</span><span>St. Jude Global &middot; St. Jude Children's Research Hospital</span></div></footer>
+<script src="site.js"></script>
+</body></html>

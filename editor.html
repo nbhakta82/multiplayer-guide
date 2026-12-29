@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For editors &middot; Multiplayer</title>
+<meta name="description" content="Set up your AI assistant once, then change a team project by saying what you want. Trusted publishers too.">
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Multiplayer<small>One project, many people, each with AI</small></a>
+  <nav aria-label="Pages"><a href="index.html">Home</a><a href="reviewer.html">Reviewers</a><a href="editor.html" aria-current="page">Editors</a><a href="lead.html">Lead</a><a href="how.html">How it works</a><a href="faq.html">Questions</a><a href="video.html">Video</a></nav>
+  <img src="assets/st-jude-global-logo.png" alt="St. Jude Global">
+</div></header>
+
+<div class="pagehead"><div class="wrap">
+  <p class="kick">For editors</p>
+  <h1>You change things by telling your AI assistant what you want</h1>
+  <p class="sub">Set up once. After that, a change is one sentence: what you want, and where it comes from.</p>
+  <div class="btns"><a class="btn primary" href="#setup">Set up once</a><a class="btn" href="#first">Make a change</a><a class="btn" href="#trusted">Trusted publisher</a></div>
+</div></div>
+
+<div class="wrap">
+<section id="setup">
+  <h2>Set up once</h2>
+  <p>You need a computer you may install software on (on a work computer, IT may have to help). On a hospital or university computer, <b>ask IT first</b> which AI assistant is allowed and whether project files may be on it.</p>
+
+  <h3>1. Make a free GitHub account</h3>
+  <p>At <a href="https://github.com/signup">github.com/signup</a>. Your username is public, so choose a professional one. Turn on two-step sign-in if asked.</p>
+
+  <h3>2. Get invited</h3>
+  <p>Send your username to the project lead. GitHub emails you an invitation: <b>accept it within 7 days</b>.</p>
+
+  <h3>3. Install one AI assistant</h3>
+  <p>Any one of these. It must be able to open files and run commands on your computer; a chat website is not enough.</p>
+  <div class="cards">
+    <div class="card"><h3>GitHub Copilot in VS Code</h3><ol class="plain">
+      <li>Install <a href="https://code.visualstudio.com/">Visual Studio Code</a>.</li>
+      <li>Choose <b>Sign In</b> for Copilot, with your GitHub account.</li>
+      <li>Open <b>Chat</b> and choose <b>Agent</b> mode.</li></ol>
+      <p>Has a free plan with a monthly allowance. <a href="https://code.visualstudio.com/docs/setup/copilot">Official steps</a></p></div>
+    <div class="card"><h3>Claude Code</h3><ol class="plain">
+      <li>Download the <a href="https://code.claude.com/docs/en/desktop-quickstart">Claude desktop app</a> and sign in.</li>
+      <li>Open the <b>Code</b> tab.</li>
+      <li>Choose <b>Local</b> and a folder.</li></ol>
+      <p>Needs a paid Claude plan. <a href="https://code.claude.com/docs/en/desktop-quickstart">Official steps</a></p></div>
+    <div class="card"><h3>Codex (ChatGPT)</h3><ol class="plain">
+      <li>Install the <a href="https://learn.chatgpt.com/docs/app">ChatGPT desktop app</a> and sign in.</li>
+      <li>Choose <b>Codex</b> in the sidebar.</li>
+      <li>Open a folder.</li></ol>
+      <p>What you can use depends on your ChatGPT plan. <a href="https://learn.chatgpt.com/docs/app">Official steps</a></p></div>
+  </div>
+  <p class="small">Working only in the web browser does not work yet: GitHub's browser agent could not reserve a part when we tried it (28 December 2026).</p>
+
+  <h3>4. Paste this once</h3>
+  <p>First make an empty folder called <b class="nw">team-projects</b> in your home folder (not in Documents, OneDrive or iCloud). Start your assistant there (in Claude or Codex, choose that folder, <b>not your whole home folder</b>; the assistant may still be able to see other files, so do not keep patient files on this computer's desktop or in that folder). Type your project's web address below; the lead can give it to you. Then copy the text and paste it to your assistant.</p>
+  <label class="addr">Project web address <input id="addr" type="url" placeholder="https://github.com/NAME/PROJECT" autocomplete="off"></label>
+  <div class="say"><q>Set up my computer for the project <span class="addr-here">PROJECT-ADDRESS</span>. Install git, Python 3 and the GitHub command line tool (gh) if they are missing; tell me about any other tool before installing it, and wait for my OK. Help me sign in with "gh auth login" in my web browser, and never ask me to type a password or code into this chat. Download the project into the folder team-projects inside my home folder (not into Documents, Desktop, OneDrive, iCloud or Dropbox). Then read AGENTS.md and tell me in plain English who is working on what. Do not change anything yet.</q></div>
+  <h3>What you will see</h3>
+  <ul>
+    <li>The assistant asks before it runs commands or installs things. Allow installing the tools named above. If it wants to delete something, or asks for a password you did not expect, stop and ask it why, or ask the lead.</li>
+    <li>A browser window opens so you can sign in to GitHub. Sometimes you copy a short code.</li>
+    <li>At the end it tells you who is working on what. You are set up.</li>
+  </ul>
+  <p class="small">You do not need to learn git, gh, Python or AGENTS.md (the project's instructions for assistants). Your assistant uses them.</p>
+</section>
+
+<section id="first">
+  <h2>Make a change</h2>
+  <p><b>Open the project folder</b> inside team-projects first (VS Code: <b>File</b>, <b>Open Folder</b>; Claude or Codex: choose it when you start). Start small, for example a typo. Say:</p>
+  <div class="say"><q>Open the project and follow AGENTS.md. Change ______. The source is ______.</q></div>
+  <p>Asking for a change means asking to publish it. Add <b>"Show me first"</b> to hold it back until you say. In a public project, the saved draft is already visible to anyone.</p>
+  <div class="mock"><div class="top">Illustration &middot; what a conversation looks like</div><div class="body">
+    <div class="msg you"><b>You</b>On the welcome page, "arive" is misspelled. Please fix it.</div>
+    <div class="msg ai"><b>Your assistant</b>I will reserve the welcome page and correct the spelling.</div>
+    <div class="msg ai"><b>Your assistant</b>Done. The checks passed and it is published. To undo it: "revert pull request 4".</div>
+  </div></div>
+  <figure><div class="scroll"><img src="screens/diff.png" alt="The change on GitHub: the old line in red says arive, the new line in green says arrive." loading="lazy"></div><figcaption>That change on GitHub (an example made for this guide): the old words in red, the new words in green.</figcaption></figure>
+
+  <h3>Will my change wait for someone?</h3>
+  <p>Only if it touches a <a href="how.html#approval">protected part</a> (the lead chooses which, for example clinical content) or a fixed rule. Then your assistant says so, and the lead or a trusted publisher gets a message. After they press Approve, it publishes itself where GitHub can do that (public projects). Otherwise, say "publish it". If in doubt, ask: "Is my change published?"</p>
+
+  <h3>Other things you can say</h3>
+  <div class="tablebox"><table>
+    <tr><th>You want to</th><th>Say</th></tr>
+    <tr><td>See it before it goes live</td><td>Add: "Show me first."</td></tr>
+    <tr><td>Know where things stand</td><td>"What is waiting for me, and who is working on what?"</td></tr>
+    <tr><td>Deal with a comment</td><td>"Look at comment number ___ and propose a change."</td></tr>
+    <tr><td>Undo something live</td><td>"Revert pull request number ___."</td></tr>
+    <tr><td>Stop without finishing</td><td>"Release my check-out."</td></tr>
+    <tr><td>Something failed</td><td>"The checks failed on my change. Find out why and fix it."</td></tr>
+  </table></div>
+</section>
+
+<section id="trusted">
+  <h2>Trusted publisher</h2>
+  <p>The lead can name an editor as a <b>trusted publisher</b>, for one project. You work exactly as an editor does, with two differences:</p>
+  <ul>
+    <li>Your own changes to protected parts <b>go live without waiting</b>.</li>
+    <li>You may <b>approve other people's</b> changes (you cannot approve your own; nobody can).</li>
+  </ul>
+  <div class="mock"><div class="top">Illustration &middot; how to approve on GitHub</div><div class="body">
+    <p><b>Change 12: Add the dose note to the topic page</b><br>Your review is requested &middot; All checks have passed</p>
+    <span class="fake-btn">Files changed</span><span class="fake-btn go">Submit review ▾</span>
+    <p style="margin-top:10px">○ Comment &nbsp; <b>● Approve</b> &nbsp; ○ <span class="nw">Request changes</span> &nbsp; <span class="fake-btn go">Submit review</span></p>
+  </div></div>
+  <p>Read the summary, open <b>Files changed</b>, and check the source. Then choose <b>Approve</b> and submit, or <b class="nw">Request changes</b> and say what to fix. Everything waiting for you is at <a href="https://github.com/pulls/review-requested">github.com/pulls/review-requested</a> (sign in first).</p>
+  <div class="note">Nobody checks a trusted publisher's own changes, and automatic checks cannot tell whether a sentence is true. Check your sources, and ask for a second opinion when it matters.</div>
+  <p>The automatic checks still apply to you. Only the lead can make exceptions to fixed rules or invite people.</p>
+</section>
+
+<section id="quiet">
+  <h2>Fewer emails</h2>
+  <ul>
+    <li>In <a href="https://github.com/settings/notifications">your GitHub notification settings</a>, turn off email for <b>Actions</b> (messages about the automatic checks). Your assistant tells you when a check fails.</li>
+    <li>In Outlook, make a rule that moves mail from <code>notifications@github.com</code> into a folder, except when the recipients include <code>review_requested@noreply.github.com</code>, <code>assign@noreply.github.com</code> or <code>mention@noreply.github.com</code>. Your inbox then keeps mostly what needs you.</li>
+  </ul>
+</section>
+</div>
+
+<footer><div class="wrap"><span><b>Multiplayer</b> &nbsp;A guide for project teams &middot; Developed by Nickhill Bhakta</span><span>St. Jude Global &middot; St. Jude Children's Research Hospital</span></div></footer>
+<script src="site.js"></script>
+</body></html>

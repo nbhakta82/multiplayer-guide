@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplayer: change one project together, with AI</title>
+<meta name="description" content="A plain-language guide for people new to AI tools and GitHub: how a team safely changes one project together.">
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Multiplayer<small>One project, many people, each with AI</small></a>
+  <nav aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="reviewer.html">Reviewers</a><a href="editor.html">Editors</a><a href="lead.html">Lead</a><a href="how.html">How it works</a><a href="faq.html">Questions</a><a href="video.html">Video</a></nav>
+  <img src="assets/st-jude-global-logo.png" alt="St. Jude Global">
+</div></header>
+
+<div class="pagehead"><div class="wrap">
+  <p class="kick">Start here</p>
+  <h1>Change one project together, each with your own AI assistant</h1>
+  <p class="sub">For any team with a project on GitHub: a website, a dashboard, a model or a set of documents. You do not need to program. You say what you want in your own words, and your assistant does the technical work.</p>
+  <div class="btns"><a class="btn primary" href="video.html">Watch the video</a><a class="btn" href="#roles">Find your part</a></div>
+</div></div>
+
+<div class="wrap">
+<section id="roles">
+  <h2>Find your part</h2>
+  <div class="cards">
+    <div class="card"><span class="tag">Most people</span><h3>Reviewer</h3><p>You answer questions or say what is wrong.</p><p>No AI. No account needed.</p><p><a class="go" href="reviewer.html">What reviewers do</a></p></div>
+    <div class="card g"><span class="tag">Makes changes</span><h3>Editor</h3><p>You tell your AI assistant what to change.</p><p>Set up once.</p><p><a class="go" href="editor.html">What editors do</a></p></div>
+    <div class="card a"><span class="tag">Named by the lead</span><h3>Trusted publisher</h3><p>An editor whose changes go live without waiting, and who may approve others'.</p><p><a class="go" href="editor.html#trusted">What is different</a></p></div>
+    <div class="card r"><span class="tag">Runs the project</span><h3>Lead</h3><p>Approves, settles disagreements, and decides who may do what.</p><p><a class="go" href="lead.html">What the lead does</a></p></div>
+  </div>
+  <div class="tablebox"><table class="roles">
+    <tr><th>Can you&hellip;</th><th>Reviewer</th><th>Editor</th><th>Trusted</th><th>Lead</th></tr>
+    <tr><td>Answer questions and comment</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Change the project</td><td>&ndash;</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Publish <a href="how.html#approval">protected parts</a> without waiting</td><td>&ndash;</td><td>&ndash;</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Approve other people's changes</td><td>&ndash;</td><td>&ndash;</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Invite or remove people</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>Yes</td></tr>
+    <tr><td>Make an exception to a fixed rule</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>Yes</td></tr>
+    <tr><td>You need an AI assistant</td><td>No</td><td>Yes</td><td>Yes</td><td>Helpful</td></tr>
+    <tr><td>You need a GitHub account</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>What is "multiplayer"?</h2>
+  <p>Think of a shared document that only changes safely. Several people work on the same project at the same time. Each person who makes changes has an <b>AI assistant</b> that does the work. A website called <b>GitHub</b> keeps <b>one approved version</b> and a record of every change.</p>
+  <div class="hub" role="img" aria-label="Two editors, each with an AI assistant, and a reviewer with a web form, all connected to one approved version on GitHub.">
+    <div class="people">
+      <div><b>You</b>tell your AI assistant what to change</div>
+      <div><b>A colleague</b>does the same with theirs</div>
+      <div><b>A reviewer</b>answers questions on a form, without AI</div>
+    </div>
+    <div class="updown" aria-hidden="true">⇅</div>
+    <div class="center">One approved version on GitHub<small>checked automatically &middot; every change recorded &middot; any change can be undone</small></div>
+  </div>
+  <p>Changes come in one at a time, checked and recorded, and nobody overwrites another person's work by accident.</p>
+</section>
+
+<section>
+  <h2>The short version, for editors</h2>
+  <ol class="plain">
+    <li><b>Say what you want</b>, and where it comes from: "Change ___. The source is ___."</li>
+    <li>Your assistant <b>reserves that part</b> (a "check-out"), so nobody else changes it at the same time.</li>
+    <li>GitHub <b>checks</b> the change automatically.</li>
+    <li>A change to a <b>protected part</b> waits for one person to approve it. Everything else goes <b>live</b> when the checks pass.</li>
+    <li>Anything can be <b>undone</b>: "Revert pull request number ___." (Your assistant gives you the number.) Undo does not erase: what was once public stays in the history.</li>
+  </ol>
+  <div class="note"><b>One rule above all: never enter patient information</b> or passwords: not in a change, a comment, a form, a screenshot, and <b>not in the chat with your AI assistant</b>. If something slips through, tell the project lead at once.</div>
+</section>
+
+<section id="public-private">
+  <h2>Public or private project</h2>
+  <p>Ask the lead which yours is. It changes who can read it and what GitHub enforces.</p>
+  <div class="tablebox"><table>
+    <tr><th></th><th>Public project</th><th>Private project (free account)</th></tr>
+    <tr><td>Who can read it</td><td>Anyone on the internet. Public means readable, not protected.</td><td>Only invited people</td></tr>
+    <tr><td>Who can change it</td><td>Only invited people; anyone else can only suggest</td><td>Only invited people</td></tr>
+    <tr><td>Are the rules enforced?</td><td><b>Yes</b>, once multiplayer is set up: GitHub blocks a change that fails a check or lacks a needed approval.</td><td><b>Not by GitHub.</b> The assistants follow the rules and checks, but an invited person could merge a change by hand.</td></tr>
+    <tr><td>Website</td><td>Public</td><td>A private project can still have a public website: ask the lead.</td></tr>
+    <tr><td>Reviewers</td><td>Use the form, or comment on the project page</td><td>Get the form or a document from the lead. They are <b>not invited</b>: whoever is invited can edit.</td></tr>
+  </table></div>
+</section>
+</div>
+
+<footer><div class="wrap"><span><b>Multiplayer</b> &nbsp;A guide for project teams &middot; Developed by Nickhill Bhakta</span><span>St. Jude Global &middot; St. Jude Children's Research Hospital</span></div></footer>
+<script src="site.js"></script>
+</body></html>
