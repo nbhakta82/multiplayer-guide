@@ -152,7 +152,8 @@ CH.append(dict(tab="Set up", title="Editors: set up once", html=two(
            ("Accept the invitation", "Within 7 days", 2),
            ("Install an AI assistant", "One of three", 3),
            ("Paste one set-up request", "From the guide, with your project's address", 4)])), beats=[
-    "Editors set up once. First, make a free GitHub account, and send your username to the project lead.",
+    "Editors set up once. On a hospital computer, first ask IT which assistant is allowed. Then make a free GitHub "
+    "account, and send your username to the project lead.",
     "You will get an invitation by email. Accept it within seven days.",
     "Then install one AI assistant that can work with files on your computer: GitHub Copilot in VS Code, Claude Code, or "
     "Codex.",
@@ -199,11 +200,12 @@ CH.append(dict(tab="Approve", title="Protected parts: one Approve", html=two(
     steps([("Some parts are protected", "For example clinical content, prices or model inputs", 1),
            ("An editor's change there waits", "For the lead or a trusted publisher", 2),
            ("They check it and press Approve", "Or ask for changes", 3),
-           ("It goes live by itself", "Nothing more to do", 4)])), beats=[
+           ("It is published", "Usually by itself", 4)])), beats=[
     "The lead chooses some parts to protect. For example, clinical content, prices, or the numbers in a model.",
     "When an editor changes a protected part, it waits for the lead, or a trusted publisher.",
     "They get a message, check the change and its source, and press Approve, or ask for changes.",
-    "Then it goes live by itself. Everything else does not wait at all.",
+    "Then it is published, usually by itself. If not, the editor asks their assistant to publish it. Everything else "
+    "does not wait at all.",
 ]))
 
 CH.append(dict(tab="The lead", title="The lead: who may do what", html=two(

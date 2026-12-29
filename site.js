@@ -12,7 +12,7 @@
     button.type = 'button';
     button.textContent = 'Copy';
     button.onclick = async () => {
-      const blank = addr && !addr.value.trim() && box.querySelector('.addr-here');
+      const blank = addr && box.querySelector('.addr-here') && !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(addr.value.trim());
       if (blank) { button.textContent = 'Type the project address first'; addr.focus(); return; }
       try { await navigator.clipboard.writeText(text.textContent.trim()); button.textContent = 'Copied'; }
       catch { button.textContent = 'Select and copy by hand'; }
